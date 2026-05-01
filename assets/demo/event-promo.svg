@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Event promo demo visual</title>
+  <desc id="desc">An event campaign visual concept with countdown layout and ticket-style cards.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#170f28"/>
+      <stop offset="100%" stop-color="#3d2d66"/>
+    </linearGradient>
+    <linearGradient id="flare" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ff7bc8"/>
+      <stop offset="100%" stop-color="#ffd06e"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <circle cx="180" cy="580" r="220" fill="#ffffff0e"/>
+  <rect x="90" y="80" width="1020" height="515" rx="30" fill="#1b1634" stroke="#ffffff22"/>
+  <g transform="translate(130 120)">
+    <rect width="520" height="200" rx="22" fill="#231a44"/>
+    <text x="34" y="68" fill="#ffb7de" font-size="22" font-family="Segoe UI, Arial, sans-serif">EVENT PROMOTION</text>
+    <text x="34" y="132" fill="#f9f4ff" font-size="50" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Weekend Festival</text>
+  </g>
+  <g transform="translate(130 350)">
+    <rect width="200" height="205" rx="18" fill="#231a44"/>
+    <text x="100" y="105" text-anchor="middle" fill="#ffd9f0" font-size="66" font-family="Segoe UI, Arial, sans-serif" font-weight="700">07</text>
+    <text x="100" y="145" text-anchor="middle" fill="#ffffffaa" font-size="20" font-family="Segoe UI, Arial, sans-serif">DAYS LEFT</text>
+  </g>
+  <g transform="translate(350 350)">
+    <rect width="300" height="205" rx="18" fill="#231a44"/>
+    <rect x="26" y="34" width="248" height="76" rx="14" fill="#ff7bc82e"/>
+    <rect x="26" y="126" width="180" height="12" rx="6" fill="#ffffff2e"/>
+    <rect x="26" y="148" width="220" height="12" rx="6" fill="#ffffff24"/>
+  </g>
+  <g transform="translate(680 120)">
+    <rect width="390" height="435" rx="24" fill="#231a44"/>
+    <rect x="28" y="30" width="334" height="220" rx="16" fill="#131026"/>
+    <rect x="28" y="275" width="260" height="14" rx="7" fill="#ffffff30"/>
+    <rect x="28" y="300" width="310" height="12" rx="6" fill="#ffffff24"/>
+    <rect x="28" y="325" width="284" height="12" rx="6" fill="#ffffff24"/>
+    <rect x="28" y="358" width="220" height="48" rx="24" fill="url(#flare)"/>
+    <text x="138" y="390" text-anchor="middle" fill="#2a0f1e" font-size="21" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Get Tickets</text>
+  </g>
+</svg>

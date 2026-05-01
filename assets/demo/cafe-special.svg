@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Cafe special demo visual</title>
+  <desc id="desc">A social ad style layout for a cafe special with coffee iconography and offer blocks.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#111217"/>
+      <stop offset="100%" stop-color="#2d3f5d"/>
+    </linearGradient>
+    <linearGradient id="bean" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e39a63"/>
+      <stop offset="100%" stop-color="#a86433"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect x="70" y="70" width="1060" height="535" rx="28" fill="#11192f" stroke="#ffffff20"/>
+  <rect x="110" y="110" width="610" height="455" rx="20" fill="#1a2848"/>
+  <circle cx="300" cy="338" r="132" fill="#e39a6335"/>
+  <path d="M250 295h100a50 50 0 0 1 0 100h-100z" fill="url(#bean)"/>
+  <rect x="230" y="390" width="140" height="18" rx="9" fill="#ffffff2f"/>
+  <rect x="230" y="420" width="190" height="14" rx="7" fill="#ffffff1f"/>
+  <rect x="760" y="120" width="330" height="140" rx="18" fill="#0f1833" stroke="#ffffff1f"/>
+  <text x="788" y="176" fill="#f9cfa8" font-size="22" font-family="Segoe UI, Arial, sans-serif">MORNING DEAL</text>
+  <text x="788" y="222" fill="#f5f7ff" font-size="40" font-family="Segoe UI, Arial, sans-serif" font-weight="700">$5 Coffee + Pastry</text>
+  <rect x="760" y="290" width="330" height="120" rx="18" fill="#0f1833" stroke="#ffffff1f"/>
+  <rect x="790" y="324" width="180" height="14" rx="7" fill="#ffffff2f"/>
+  <rect x="790" y="350" width="220" height="14" rx="7" fill="#ffffff24"/>
+  <rect x="790" y="376" width="165" height="14" rx="7" fill="#ffffff24"/>
+  <rect x="760" y="438" width="330" height="127" rx="18" fill="#0f1833" stroke="#ffffff1f"/>
+  <rect x="790" y="470" width="250" height="18" rx="9" fill="#ffffff30"/>
+  <rect x="790" y="500" width="204" height="14" rx="7" fill="#ffffff24"/>
+  <rect x="110" y="590" width="220" height="8" rx="4" fill="#ffffff18"/>
+</svg>

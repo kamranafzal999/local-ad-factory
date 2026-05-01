@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Tradie before and after demo visual</title>
+  <desc id="desc">A split panel mockup for project transformation content for tradies and renovators.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#101417"/>
+      <stop offset="100%" stop-color="#34424c"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffb648"/>
+      <stop offset="100%" stop-color="#ff7f2f"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect x="75" y="75" width="1050" height="525" rx="28" fill="#121d24" stroke="#ffffff24"/>
+  <text x="110" y="140" fill="#ffcc7d" font-size="26" font-family="Segoe UI, Arial, sans-serif">PROJECT TRANSFORMATION</text>
+  <rect x="110" y="170" width="470" height="360" rx="20" fill="#28353f"/>
+  <text x="145" y="220" fill="#e6edf7" font-size="32" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Before</text>
+  <rect x="145" y="250" width="400" height="220" rx="16" fill="#151b21"/>
+  <rect x="620" y="170" width="470" height="360" rx="20" fill="#2f3f4b"/>
+  <text x="655" y="220" fill="#e6edf7" font-size="32" font-family="Segoe UI, Arial, sans-serif" font-weight="700">After</text>
+  <rect x="655" y="250" width="400" height="220" rx="16" fill="#293b47"/>
+  <circle cx="600" cy="350" r="42" fill="url(#accent)"/>
+  <path d="M584 350h32M600 334v32" stroke="#141004" stroke-width="7" stroke-linecap="round"/>
+  <rect x="110" y="548" width="300" height="14" rx="7" fill="#ffffff2f"/>
+  <rect x="110" y="572" width="430" height="12" rx="6" fill="#ffffff23"/>
+  <rect x="820" y="542" width="270" height="48" rx="24" fill="url(#accent)"/>
+  <text x="955" y="573" text-anchor="middle" fill="#1a0e05" font-size="22" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Request a Quote</text>
+</svg>

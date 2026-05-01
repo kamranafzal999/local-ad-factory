@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Gym membership push demo visual</title>
+  <desc id="desc">A high-energy gym membership promo mockup with bold diagonal sections and call-to-action cards.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f1118"/>
+      <stop offset="100%" stop-color="#302a4f"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8eff6d"/>
+      <stop offset="100%" stop-color="#42d67f"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <path d="M0 530l430-530h330L320 675H0z" fill="#ffffff0f"/>
+  <rect x="90" y="85" width="1020" height="505" rx="30" fill="#131a2d" stroke="#ffffff20"/>
+  <g transform="translate(135 130)">
+    <rect width="450" height="205" rx="20" fill="#1c2440"/>
+    <text x="34" y="72" fill="#a5ff95" font-size="22" font-family="Segoe UI, Arial, sans-serif">MEMBERSHIP PUSH</text>
+    <text x="34" y="138" fill="#f5fbff" font-size="50" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Join in 48 Hours</text>
+  </g>
+  <g transform="translate(135 360)">
+    <rect width="210" height="190" rx="18" fill="#1c2440"/>
+    <circle cx="105" cy="72" r="34" fill="#8eff6d66"/>
+    <rect x="34" y="128" width="142" height="12" rx="6" fill="#ffffff2f"/>
+    <rect x="34" y="152" width="110" height="10" rx="5" fill="#ffffff23"/>
+  </g>
+  <g transform="translate(365 360)">
+    <rect width="220" height="190" rx="18" fill="#1c2440"/>
+    <path d="M45 120l30-46 30 24 26-36 26 32" stroke="#8eff6d" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="32" y="144" width="150" height="12" rx="6" fill="#ffffff2f"/>
+  </g>
+  <g transform="translate(620 130)">
+    <rect width="445" height="420" rx="24" fill="#1c2440"/>
+    <rect x="30" y="30" width="385" height="220" rx="16" fill="#101629"/>
+    <rect x="30" y="278" width="320" height="14" rx="7" fill="#ffffff30"/>
+    <rect x="30" y="304" width="265" height="12" rx="6" fill="#ffffff24"/>
+    <rect x="30" y="330" width="290" height="12" rx="6" fill="#ffffff24"/>
+    <rect x="30" y="362" width="245" height="46" rx="23" fill="url(#accent)"/>
+    <text x="152" y="392" text-anchor="middle" fill="#0f220f" font-size="22" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Start Today</text>
+  </g>
+</svg>

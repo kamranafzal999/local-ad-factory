@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Restaurant promo demo visual</title>
+  <desc id="desc">A cinematic restaurant ad mockup with phone frame, offer badge, and food-themed abstract layout.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d111f"/>
+      <stop offset="100%" stop-color="#1f2f59"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ff7a2f"/>
+      <stop offset="100%" stop-color="#ffba63"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <circle cx="980" cy="70" r="190" fill="#ffffff12"/>
+  <rect x="85" y="90" width="460" height="500" rx="28" fill="#0f1833" stroke="#ffffff28"/>
+  <rect x="110" y="135" width="410" height="420" rx="22" fill="#1b2b52"/>
+  <rect x="130" y="160" width="370" height="200" rx="16" fill="#ff7a2f40"/>
+  <rect x="130" y="380" width="250" height="20" rx="10" fill="#ffffff36"/>
+  <rect x="130" y="415" width="300" height="16" rx="8" fill="#ffffff22"/>
+  <rect x="130" y="443" width="260" height="16" rx="8" fill="#ffffff22"/>
+  <g transform="translate(590 120)">
+    <rect width="530" height="130" rx="24" fill="#0f1833" stroke="#ffffff22"/>
+    <text x="34" y="52" fill="#ffba63" font-size="20" font-family="Segoe UI, Arial, sans-serif">DINNER SPECIAL</text>
+    <text x="34" y="98" fill="#f6f8ff" font-size="46" font-family="Segoe UI, Arial, sans-serif" font-weight="700">2 Courses from $39</text>
+  </g>
+  <g transform="translate(590 290)">
+    <rect width="260" height="210" rx="22" fill="#0f1833" stroke="#ffffff22"/>
+    <circle cx="62" cy="62" r="32" fill="url(#accent)"/>
+    <rect x="28" y="122" width="206" height="16" rx="8" fill="#ffffff2a"/>
+    <rect x="28" y="150" width="170" height="14" rx="7" fill="#ffffff22"/>
+    <rect x="28" y="176" width="190" height="14" rx="7" fill="#ffffff22"/>
+  </g>
+  <g transform="translate(875 290)">
+    <rect width="245" height="210" rx="22" fill="#0f1833" stroke="#ffffff22"/>
+    <rect x="24" y="26" width="198" height="110" rx="14" fill="#ffba6333"/>
+    <rect x="24" y="150" width="150" height="14" rx="7" fill="#ffffff2a"/>
+    <rect x="24" y="174" width="118" height="14" rx="7" fill="#ffffff22"/>
+  </g>
+  <rect x="590" y="532" width="312" height="54" rx="27" fill="url(#accent)"/>
+  <text x="746" y="567" text-anchor="middle" fill="#140800" font-size="24" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Book This Week</text>
+</svg>

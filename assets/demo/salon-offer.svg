@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Salon offer demo visual</title>
+  <desc id="desc">A premium salon social media mockup with layered panels and booking offer highlights.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#110f22"/>
+      <stop offset="100%" stop-color="#3a2e5f"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ff87bd"/>
+      <stop offset="100%" stop-color="#ffcd85"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <circle cx="180" cy="90" r="160" fill="#ffffff12"/>
+  <rect x="90" y="80" width="400" height="520" rx="32" fill="#181532" stroke="#ffffff28"/>
+  <rect x="118" y="120" width="344" height="250" rx="20" fill="#2e2450"/>
+  <rect x="118" y="388" width="220" height="18" rx="9" fill="#ffffff30"/>
+  <rect x="118" y="420" width="300" height="14" rx="7" fill="#ffffff25"/>
+  <rect x="118" y="446" width="280" height="14" rx="7" fill="#ffffff25"/>
+  <g transform="translate(540 95)">
+    <rect width="570" height="180" rx="26" fill="#181532" stroke="#ffffff28"/>
+    <text x="40" y="65" fill="#ff9ec9" font-size="24" font-family="Segoe UI, Arial, sans-serif">BOOKING PROMO</text>
+    <text x="40" y="124" fill="#f7f7ff" font-size="52" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Skin Glow Package</text>
+  </g>
+  <g transform="translate(540 305)">
+    <rect width="270" height="210" rx="22" fill="#181532" stroke="#ffffff28"/>
+    <rect x="26" y="30" width="218" height="118" rx="16" fill="#ff87bd30"/>
+    <rect x="26" y="160" width="190" height="14" rx="7" fill="#ffffff2e"/>
+    <rect x="26" y="184" width="150" height="14" rx="7" fill="#ffffff24"/>
+  </g>
+  <g transform="translate(840 305)">
+    <rect width="270" height="210" rx="22" fill="#181532" stroke="#ffffff28"/>
+    <circle cx="76" cy="74" r="38" fill="url(#glow)"/>
+    <rect x="26" y="136" width="220" height="14" rx="7" fill="#ffffff2e"/>
+    <rect x="26" y="160" width="188" height="14" rx="7" fill="#ffffff24"/>
+    <rect x="26" y="184" width="160" height="14" rx="7" fill="#ffffff24"/>
+  </g>
+  <rect x="540" y="545" width="320" height="50" rx="25" fill="url(#glow)"/>
+  <text x="700" y="578" text-anchor="middle" fill="#160a16" font-size="23" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Secure Appointments</text>
+</svg>

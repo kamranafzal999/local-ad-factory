@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Mechanic service promo demo visual</title>
+  <desc id="desc">A workshop service promo mockup with checklist panels and maintenance call to action.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#121417"/>
+      <stop offset="100%" stop-color="#3b4652"/>
+    </linearGradient>
+    <linearGradient id="cta" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffc66c"/>
+      <stop offset="100%" stop-color="#ff8f3f"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect x="95" y="70" width="1010" height="535" rx="30" fill="#161f2a" stroke="#ffffff22"/>
+  <g transform="translate(130 105)">
+    <rect width="480" height="220" rx="20" fill="#1e2d3f"/>
+    <text x="34" y="70" fill="#ffcf86" font-size="22" font-family="Segoe UI, Arial, sans-serif">SERVICE PROMO</text>
+    <text x="34" y="132" fill="#f8fbff" font-size="46" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Winter Check from $99</text>
+  </g>
+  <g transform="translate(130 350)">
+    <rect width="280" height="220" rx="20" fill="#1e2d3f"/>
+    <rect x="24" y="34" width="16" height="16" rx="4" fill="#ffc66c"/>
+    <rect x="48" y="36" width="170" height="12" rx="6" fill="#ffffff33"/>
+    <rect x="24" y="70" width="16" height="16" rx="4" fill="#ffc66c"/>
+    <rect x="48" y="72" width="146" height="12" rx="6" fill="#ffffff2b"/>
+    <rect x="24" y="106" width="16" height="16" rx="4" fill="#ffc66c"/>
+    <rect x="48" y="108" width="190" height="12" rx="6" fill="#ffffff2b"/>
+  </g>
+  <g transform="translate(430 350)">
+    <rect width="180" height="220" rx="20" fill="#1e2d3f"/>
+    <circle cx="90" cy="78" r="42" fill="#ff8f3f55"/>
+    <path d="M76 78h28M90 64v28" stroke="#201207" stroke-width="7" stroke-linecap="round"/>
+    <rect x="28" y="146" width="124" height="12" rx="6" fill="#ffffff2d"/>
+    <rect x="28" y="168" width="90" height="10" rx="5" fill="#ffffff22"/>
+  </g>
+  <g transform="translate(640 105)">
+    <rect width="430" height="465" rx="22" fill="#1e2d3f"/>
+    <rect x="30" y="34" width="370" height="180" rx="16" fill="#101826"/>
+    <rect x="30" y="238" width="268" height="14" rx="7" fill="#ffffff33"/>
+    <rect x="30" y="264" width="328" height="12" rx="6" fill="#ffffff27"/>
+    <rect x="30" y="288" width="290" height="12" rx="6" fill="#ffffff27"/>
+    <rect x="30" y="340" width="240" height="50" rx="25" fill="url(#cta)"/>
+    <text x="150" y="373" text-anchor="middle" fill="#2a1508" font-size="21" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Call to Book</text>
+  </g>
+</svg>

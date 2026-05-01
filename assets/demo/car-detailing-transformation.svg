@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Car detailing transformation demo visual</title>
+  <desc id="desc">A glossy detailing ad concept with before and after showcase and premium service badge.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0c1018"/>
+      <stop offset="100%" stop-color="#203850"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#69c9ff"/>
+      <stop offset="100%" stop-color="#9aeeff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <circle cx="1000" cy="560" r="220" fill="#ffffff10"/>
+  <rect x="80" y="80" width="1040" height="515" rx="28" fill="#111b2d" stroke="#ffffff22"/>
+  <rect x="120" y="130" width="550" height="360" rx="22" fill="#0f1624"/>
+  <rect x="150" y="165" width="240" height="290" rx="18" fill="#233246"/>
+  <text x="182" y="205" fill="#d5deed" font-size="24" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Before</text>
+  <rect x="405" y="165" width="240" height="290" rx="18" fill="#2b4963"/>
+  <text x="445" y="205" fill="#e9f9ff" font-size="24" font-family="Segoe UI, Arial, sans-serif" font-weight="700">After</text>
+  <rect x="700" y="130" width="380" height="160" rx="20" fill="#0f1624" stroke="#ffffff1d"/>
+  <text x="730" y="190" fill="#9ee7ff" font-size="22" font-family="Segoe UI, Arial, sans-serif">DETAILING PROMO</text>
+  <text x="730" y="240" fill="#f2f8ff" font-size="40" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Mirror Finish Package</text>
+  <rect x="700" y="315" width="380" height="175" rx="20" fill="#0f1624" stroke="#ffffff1d"/>
+  <circle cx="758" cy="372" r="26" fill="url(#shine)"/>
+  <rect x="800" y="356" width="240" height="14" rx="7" fill="#ffffff2e"/>
+  <rect x="800" y="381" width="198" height="12" rx="6" fill="#ffffff23"/>
+  <rect x="800" y="404" width="220" height="12" rx="6" fill="#ffffff23"/>
+  <rect x="120" y="520" width="300" height="50" rx="25" fill="url(#shine)"/>
+  <text x="270" y="553" text-anchor="middle" fill="#082130" font-size="22" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Book Now</text>
+</svg>
